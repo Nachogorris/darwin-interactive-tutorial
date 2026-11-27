@@ -1,0 +1,13 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary / local archives
+*.log
+*.tmp
+darwin-interactive-tutorial-v*.zip
